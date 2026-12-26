@@ -25,9 +25,7 @@ from visualization_msgs.msg import Marker, MarkerArray
 from torch_pointcloud.models.pointpillars import PointPillarsDetection
 from torch_pointcloud.ops.box3d import nms3d
 
-from three_d_lod.hf_pointpillars_node import (
-    hard_voxelize_numpy,
-)
+from .hf_pointpillars_node import hard_voxelize_numpy
 
 
 CLASS_COLORS = {

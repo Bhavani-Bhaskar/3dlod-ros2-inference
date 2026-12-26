@@ -84,7 +84,7 @@ The GPU entries should include:
 
 ## 1. CPU/project-model launch
 
-This launch uses `three_d_lod.inference_node`, which loads the compact project
+This launch uses `3DLOD.inference_node`, which loads the compact project
 PointPillars model on CPU. Pass a project checkpoint created by the CPU
 training pipeline. The typical score threshold for this project model is low
 because its raw scores are not calibrated like conventional probabilities.

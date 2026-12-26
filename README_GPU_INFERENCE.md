@@ -11,8 +11,8 @@ dependencies at runtime.
 
 | File | Purpose |
 |---|---|
-| `three_d_lod/hf_pointpillars_node.py` | One-class `Pedestrian` inference node. It can load a local fine-tuned checkpoint or the public KITTI model when no checkpoint is supplied. |
-| `three_d_lod/hf_pointpillars_pedestrian_tree_node.py` | Two-class `Pedestrian` + `Trees` inference node. It loads the two-class fine-tuned checkpoint and uses separate score thresholds. |
+| `3DLOD/hf_pointpillars_node.py` | One-class `Pedestrian` inference node. It can load a local fine-tuned checkpoint or the public KITTI model when no checkpoint is supplied. |
+| `3DLOD/hf_pointpillars_pedestrian_tree_node.py` | Two-class `Pedestrian` + `Trees` inference node. It loads the two-class fine-tuned checkpoint and uses separate score thresholds. |
 | `launch/hf_pointpillars_bag.launch.py` | One-class node + RViz2 + rosbag2/MCAP playback. |
 | `launch/hf_pointpillars_pedestrian_tree_bag.launch.py` | Two-class node + RViz2 + rosbag2/MCAP playback. |
 | `rviz/hf_pointpillars.rviz` | RViz display for one-class detections. |
@@ -236,8 +236,8 @@ Commit the following source files:
 package.xml
 setup.py
 setup.cfg
-three_d_lod/hf_pointpillars_node.py
-three_d_lod/hf_pointpillars_pedestrian_tree_node.py
+3DLOD/hf_pointpillars_node.py
+3DLOD/hf_pointpillars_pedestrian_tree_node.py
 launch/hf_pointpillars_bag.launch.py
 launch/hf_pointpillars_pedestrian_tree_bag.launch.py
 rviz/hf_pointpillars.rviz
@@ -252,4 +252,3 @@ artifact store:
 - MCAP recordings and prepared point-cloud frames
 - virtual environments, CUDA libraries, `build/`, `install/`, and `log/`
 - machine-specific absolute paths and credentials
-

@@ -2,7 +2,7 @@ from setuptools import setup
 import os
 from glob import glob
 package_name = "3DLOD"
-python_module = "three_d_lod"
+python_module = "3DLOD"
 
 setup(
     name=package_name,
@@ -38,10 +38,10 @@ setup(
     license="Apache-2.0",
     entry_points={
         "console_scripts": [
-            "inference_node = three_d_lod.inference_node:main",
-            "hf_pointpillars_node = three_d_lod.hf_pointpillars_node:main",
+            "inference_node = 3DLOD.inference_node:main",
+            "hf_pointpillars_node = 3DLOD.hf_pointpillars_node:main",
             "hf_pointpillars_pedestrian_tree_node = "
-            "three_d_lod.hf_pointpillars_pedestrian_tree_node:main",
+            "3DLOD.hf_pointpillars_pedestrian_tree_node:main",
         ],
     },
 )
