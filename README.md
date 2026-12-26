@@ -109,7 +109,7 @@ ros2 launch 3DLOD hf_pointpillars_bag.launch.py \
   checkpoint:=/absolute/path/to/pedestrian/best.pt.zip \
   bag_path:=/absolute/path/to/Data \
   device:=cuda \
-  score_threshold:=0.05 \
+  score_threshold:=0.30 \
   playback_rate:=1.0
 ```
 
